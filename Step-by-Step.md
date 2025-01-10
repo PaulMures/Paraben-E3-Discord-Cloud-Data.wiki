@@ -1,0 +1,3 @@
+1. First, create or import a case. If you are working with a device, add it as evidence.
+2. Navigate to the Cloud Import wizard at the top tool bar in Evidence (see CloudImportLocation.png). If you already have a device or individual authentication file, navigate to it using the "Add Auth Data File" button (see CloudDataImportWizard.png). If you are working solely with account credentials, click the "Add Account" button, then select Discord under data source and fill out the required credentials (see AddDiscordAccount.png). 
+3. 
